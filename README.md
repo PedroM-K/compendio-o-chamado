@@ -1,20 +1,17 @@
-# Compêndio O Chamado
+# Compêndio — O Chamado
 
-## Aviso Legal & Conteúdo Não Oficial
+Site estático criado para reunir e consultar rapidamente as regras da casa, trilhas extras, itens amaldiçoados e anotações da mesa **O Chamado RPG**.
 
-Este é um projeto 100% feito por fãs, sem qualquer fim lucrativo ou intenção de comercialização.
+Acesso online: https://pedrom-k.github.io/compendio-o-chamado/
 
-Todo o conteúdo aqui reunido é não oficial e foi desenvolvido para uso em mesa. Ordem Paranormal RPG é uma obra criada por Rafael Lange (Cellbit) e publicada pela Jambô Editora. Todos os direitos sobre o universo, regras-base e marcas registradas pertencem aos seus respectivos criadores.
+---
 
-## Sobre o Projeto
+## Como usar localmente
 
-Este projeto nasceu da mesa de RPG O Chamado RPG, um grupo de amigos que joga campanhas juntos há anos.
+O projeto é feito em HTML, CSS e JavaScript puros, sem build nem dependências: basta clonar o repositório e abrir o arquivo `index.html` no navegador.
 
-Ao longo desse tempo, criamos inúmeras regras da casa, trilhas extras, itens amaldiçoados e novos conceitos para expandir nossas histórias. Todo esse material ficava espalhado em documentos soltos, tornando a consulta lenta.
+---
 
-Este site foi criado exclusivamente para reunir, organizar e facilitar o acesso a todo esse conteúdo em um só lugar, tanto para os jogadores quanto para o mestre.
+## Aviso legal
 
-## Créditos
-
-- **Criação & Desenvolvimento:** Jogadores de O Chamado RPG & Companhia
-- **Sistema Base:** [Ordem Paranormal RPG](https://ordemparanormal.com.br/) (Jambô Editora / Cellbit)
+Projeto sem fins lucrativos feito por fãs para uso interno em mesa. *Ordem Paranormal RPG* é uma obra criada por Rafael Lange (Cellbit) e publicada pela Jambô Editora; todos os direitos sobre o universo e regras-base pertencem aos seus respectivos criadores.
