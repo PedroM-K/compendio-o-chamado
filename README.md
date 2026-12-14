@@ -15,3 +15,11 @@ O projeto é feito em HTML, CSS e JavaScript puros, sem build nem dependências:
 ## Aviso legal
 
 Projeto sem fins lucrativos feito por fãs para uso interno em mesa. *Ordem Paranormal RPG* é uma obra criada por Rafael Lange (Cellbit) e publicada pela Jambô Editora; todos os direitos sobre o universo e regras-base pertencem aos seus respectivos criadores.
+
+---
+
+## Créditos e Autoria
+
+- **Desenvolvimento Web:** [Pedro Moreira de Souza](https://github.com/PedroM-K), com colaboração de amigos no código.
+- **Conteúdo Original (Fã):** Criado pelos amigos da mesa **O Chamado RPG**.
+- **Direitos Autorais:** Todos os direitos reservados aos respectivos autores. Este repositório não concede licença aberta para cópia ou redistribuição comercial do conteúdo criado pelo grupo.
