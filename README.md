@@ -20,6 +20,6 @@ Projeto sem fins lucrativos feito por fãs para uso interno em mesa. *Ordem Para
 
 ## Créditos e Autoria
 
-- **Desenvolvimento Web:** [Pedro Moreira de Souza](https://github.com/PedroM-K), com colaboração de amigos no código.
-- **Conteúdo Original (Fã):** Criado pelos amigos da mesa **O Chamado RPG**.
+- **Desenvolvimento Web:** [Pedro Moreira de Souza](https://github.com/PedroM-K).
+- **Conteúdo Original (Fã):** Criado por **Luigi**, **Arthur**, **JP** e **Gustavo** para a mesa **O Chamado RPG**.
 - **Direitos Autorais:** Todos os direitos reservados aos respectivos autores. Este repositório não concede licença aberta para cópia ou redistribuição comercial do conteúdo criado pelo grupo.
