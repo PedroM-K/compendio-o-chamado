@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <!-- Fine framing corner lines -->
+  <path d="M8 164 L8 8 L164 8" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
+  <path d="M14 118 L14 14 L118 14" stroke="#ffffff" stroke-width="0.7" stroke-linecap="round" opacity="0.32"/>
+  <circle cx="8" cy="8" r="2.2" fill="#ffffff" opacity="0.75"/>
+
+  <!-- Top thorny vine -->
+  <path d="M46 26 C68 15, 92 27, 120 18 C138 12, 154 13, 169 17" stroke="#ffffff" stroke-width="1.35" stroke-linecap="round"/>
+  <path d="M62 21 C76 28, 86 30, 98 25" stroke="#ffffff" stroke-width="0.95" stroke-linecap="round" opacity="0.8"/>
+  <!-- Top thorns -->
+  <path d="M67 19 L70 13 L73 19 Z" fill="#ffffff" opacity="0.9"/>
+  <path d="M101 22 L105 28 L107 21 Z" fill="#ffffff" opacity="0.85"/>
+  <path d="M132 15 L136 10 L138 15 Z" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Top leaves -->
+  <path d="M77 21 C82 9, 95 8, 102 15 C94 20, 84 22, 77 21 Z" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M78 20 C86 16, 93 14, 100 15" stroke="#ffffff" stroke-width="0.75" opacity="0.75"/>
+
+  <path d="M104 21 C111 29, 123 31, 130 24 C122 19, 112 18, 104 21 Z" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M106 21 C114 23, 121 24, 128 24" stroke="#ffffff" stroke-width="0.7" opacity="0.7"/>
+
+  <!-- Top rosebud -->
+  <path d="M144 15 C149 9, 158 10, 161 15 C156 19, 149 19, 144 15 Z" fill="#ffffff" fill-opacity="0.22" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M149 14 C153 12, 156 13, 159 15" stroke="#ffffff" stroke-width="0.8"/>
+  <path d="M142 15 C144 11, 147 10, 149 11" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round"/>
+  <path d="M142 16 C145 19, 148 20, 151 19" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round"/>
+  <path d="M161 15 C166 15, 170 12, 172 9" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Left thorny vine (organically asymmetric) -->
+  <path d="M26 46 C16 70, 28 96, 18 124 C13 141, 14 156, 18 170" stroke="#ffffff" stroke-width="1.35" stroke-linecap="round"/>
+  <path d="M22 65 C29 79, 31 90, 26 102" stroke="#ffffff" stroke-width="0.95" stroke-linecap="round" opacity="0.8"/>
+  <!-- Left thorns -->
+  <path d="M20 69 L14 72 L20 75 Z" fill="#ffffff" opacity="0.9"/>
+  <path d="M23 104 L29 108 L22 110 Z" fill="#ffffff" opacity="0.85"/>
+  <path d="M16 135 L11 139 L16 141 Z" fill="#ffffff" opacity="0.8"/>
+
+  <!-- Left leaves -->
+  <path d="M21 78 C9 83, 8 96, 15 103 C20 95, 22 85, 21 78 Z" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M20 79 C16 87, 14 94, 15 101" stroke="#ffffff" stroke-width="0.75" opacity="0.75"/>
+
+  <path d="M22 106 C30 113, 32 125, 25 132 C20 124, 19 114, 22 106 Z" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M22 108 C24 116, 25 123, 25 130" stroke="#ffffff" stroke-width="0.7" opacity="0.7"/>
+
+  <!-- Left rosebud -->
+  <path d="M16 145 C10 150, 11 159, 16 162 C20 157, 20 150, 16 145 Z" fill="#ffffff" fill-opacity="0.22" stroke="#ffffff" stroke-width="1.15" stroke-linejoin="round"/>
+  <path d="M15 150 C13 154, 14 157, 16 160" stroke="#ffffff" stroke-width="0.8"/>
+  <path d="M16 143 C12 145, 11 148, 12 150" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round"/>
+  <path d="M17 143 C20 146, 21 149, 20 152" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round"/>
+  <path d="M16 162 C16 167, 13 171, 10 173" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Inner diagonal leaf & tendril -->
+  <path d="M44 44 C53 43, 60 49, 61 58 C52 57, 45 52, 44 44 Z" fill="#ffffff" fill-opacity="0.15" stroke="#ffffff" stroke-width="1.05" stroke-linejoin="round"/>
+  <path d="M45 45 C50 49, 55 53, 59 56" stroke="#ffffff" stroke-width="0.7" opacity="0.7"/>
+  <path d="M46 39 C56 37, 63 39, 68 35 C71 32, 70 28, 67 28" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+  <path d="M39 46 C37 56, 39 63, 35 68 C32 71, 28 70, 28 67" stroke="#ffffff" stroke-width="0.85" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Main Gothic Rose Bloom (centered ~33,33) -->
+  <!-- Outer petals -->
+  <path d="M22 25 C17 18, 25 11, 34 15 C42 12, 50 18, 46 27 C52 33, 49 44, 40 46 C36 52, 24 51, 21 43 C13 40, 14 29, 22 25 Z" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-width="1.35" stroke-linejoin="round"/>
+  <!-- Mid layered petals -->
+  <path d="M24 27 C24 19, 36 17, 41 24 C45 30, 42 40, 34 42 C26 43, 21 35, 24 27 Z" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-width="1.25"/>
+  <path d="M23 33 C25 24, 34 21, 41 26" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M42 29 C43 37, 36 44, 27 42" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+  <path d="M25 40 C19 34, 21 24, 29 21" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round"/>
+  <!-- Inner spiral bud -->
+  <path d="M29 31 C29 26, 36 25, 38 30 C40 35, 34 39, 30 37 C27 35, 27 30, 31 29 C34 28, 36 31, 34 33 C33 34, 31 34, 31 32" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="33" cy="31.5" r="1.4" fill="#ffffff" opacity="0.85"/>
+</svg>

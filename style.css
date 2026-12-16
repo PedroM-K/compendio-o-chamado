@@ -26,6 +26,7 @@
     --active-accent-rgb: 201, 160, 85;
     --mouse-x: 50%;
     --mouse-y: 50%;
+    --corner-rose-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%3E%20%3Cpath%20d%3D%22M8%20164%20L8%208%20L164%208%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.1%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.55%22%2F%3E%20%3Cpath%20d%3D%22M14%20118%20L14%2014%20L118%2014%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.7%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.32%22%2F%3E%20%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222.2%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.75%22%2F%3E%20%3Cpath%20d%3D%22M46%2026%20C68%2015%2C%2092%2027%2C%20120%2018%20C138%2012%2C%20154%2013%2C%20169%2017%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.35%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M62%2021%20C76%2028%2C%2086%2030%2C%2098%2025%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.95%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.8%22%2F%3E%20%3Cpath%20d%3D%22M67%2019%20L70%2013%20L73%2019%20Z%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22%2F%3E%20%3Cpath%20d%3D%22M101%2022%20L105%2028%20L107%2021%20Z%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.85%22%2F%3E%20%3Cpath%20d%3D%22M132%2015%20L136%2010%20L138%2015%20Z%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.8%22%2F%3E%20%3Cpath%20d%3D%22M77%2021%20C82%209%2C%2095%208%2C%20102%2015%20C94%2020%2C%2084%2022%2C%2077%2021%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.16%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.15%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M78%2020%20C86%2016%2C%2093%2014%2C%20100%2015%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.75%22%20opacity%3D%220.75%22%2F%3E%20%3Cpath%20d%3D%22M104%2021%20C111%2029%2C%20123%2031%2C%20130%2024%20C122%2019%2C%20112%2018%2C%20104%2021%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.14%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.1%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M106%2021%20C114%2023%2C%20121%2024%2C%20128%2024%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.7%22%20opacity%3D%220.7%22%2F%3E%20%3Cpath%20d%3D%22M144%2015%20C149%209%2C%20158%2010%2C%20161%2015%20C156%2019%2C%20149%2019%2C%20144%2015%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.22%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.15%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M149%2014%20C153%2012%2C%20156%2013%2C%20159%2015%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.8%22%2F%3E%20%3Cpath%20d%3D%22M142%2015%20C144%2011%2C%20147%2010%2C%20149%2011%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M142%2016%20C145%2019%2C%20148%2020%2C%20151%2019%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M161%2015%20C166%2015%2C%20170%2012%2C%20172%209%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.75%22%2F%3E%20%3Cpath%20d%3D%22M26%2046%20C16%2070%2C%2028%2096%2C%2018%20124%20C13%20141%2C%2014%20156%2C%2018%20170%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.35%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M22%2065%20C29%2079%2C%2031%2090%2C%2026%20102%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.95%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.8%22%2F%3E%20%3Cpath%20d%3D%22M20%2069%20L14%2072%20L20%2075%20Z%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.9%22%2F%3E%20%3Cpath%20d%3D%22M23%20104%20L29%20108%20L22%20110%20Z%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.85%22%2F%3E%20%3Cpath%20d%3D%22M16%20135%20L11%20139%20L16%20141%20Z%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.8%22%2F%3E%20%3Cpath%20d%3D%22M21%2078%20C9%2083%2C%208%2096%2C%2015%20103%20C20%2095%2C%2022%2085%2C%2021%2078%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.16%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.15%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M20%2079%20C16%2087%2C%2014%2094%2C%2015%20101%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.75%22%20opacity%3D%220.75%22%2F%3E%20%3Cpath%20d%3D%22M22%20106%20C30%20113%2C%2032%20125%2C%2025%20132%20C20%20124%2C%2019%20114%2C%2022%20106%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.14%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.1%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M22%20108%20C24%20116%2C%2025%20123%2C%2025%20130%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.7%22%20opacity%3D%220.7%22%2F%3E%20%3Cpath%20d%3D%22M16%20145%20C10%20150%2C%2011%20159%2C%2016%20162%20C20%20157%2C%2020%20150%2C%2016%20145%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.22%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.15%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M15%20150%20C13%20154%2C%2014%20157%2C%2016%20160%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.8%22%2F%3E%20%3Cpath%20d%3D%22M16%20143%20C12%20145%2C%2011%20148%2C%2012%20150%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M17%20143%20C20%20146%2C%2021%20149%2C%2020%20152%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M16%20162%20C16%20167%2C%2013%20171%2C%2010%20173%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.75%22%2F%3E%20%3Cpath%20d%3D%22M44%2044%20C53%2043%2C%2060%2049%2C%2061%2058%20C52%2057%2C%2045%2052%2C%2044%2044%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.05%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M45%2045%20C50%2049%2C%2055%2053%2C%2059%2056%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.7%22%20opacity%3D%220.7%22%2F%3E%20%3Cpath%20d%3D%22M46%2039%20C56%2037%2C%2063%2039%2C%2068%2035%20C71%2032%2C%2070%2028%2C%2067%2028%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.65%22%2F%3E%20%3Cpath%20d%3D%22M39%2046%20C37%2056%2C%2039%2063%2C%2035%2068%20C32%2071%2C%2028%2070%2C%2028%2067%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%220.85%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.65%22%2F%3E%20%3Cpath%20d%3D%22M22%2025%20C17%2018%2C%2025%2011%2C%2034%2015%20C42%2012%2C%2050%2018%2C%2046%2027%20C52%2033%2C%2049%2044%2C%2040%2046%20C36%2052%2C%2024%2051%2C%2021%2043%20C13%2040%2C%2014%2029%2C%2022%2025%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.12%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.35%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M24%2027%20C24%2019%2C%2036%2017%2C%2041%2024%20C45%2030%2C%2042%2040%2C%2034%2042%20C26%2043%2C%2021%2035%2C%2024%2027%20Z%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.16%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.25%22%2F%3E%20%3Cpath%20d%3D%22M23%2033%20C25%2024%2C%2034%2021%2C%2041%2026%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M42%2029%20C43%2037%2C%2036%2044%2C%2027%2042%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.15%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M25%2040%20C19%2034%2C%2021%2024%2C%2029%2021%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.1%22%20stroke-linecap%3D%22round%22%2F%3E%20%3Cpath%20d%3D%22M29%2031%20C29%2026%2C%2036%2025%2C%2038%2030%20C40%2035%2C%2034%2039%2C%2030%2037%20C27%2035%2C%2027%2030%2C%2031%2029%20C34%2028%2C%2036%2031%2C%2034%2033%20C33%2034%2C%2031%2034%2C%2031%2032%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%20%3Ccircle%20cx%3D%2233%22%20cy%3D%2231.5%22%20r%3D%221.4%22%20fill%3D%22%23ffffff%22%20opacity%3D%220.85%22%2F%3E%20%3C%2Fsvg%3E");
 }
 
 * {
@@ -915,7 +916,7 @@ main {
 }
 
 .trail-intro {
-    background: var(--bg-card);
+    background: linear-gradient(90deg, rgba(var(--active-accent-rgb), 0.04), transparent 50%), var(--bg-card);
     border: 1px solid var(--border);
     border-left: 3px solid var(--accent-color);
     padding: 22px 28px;
@@ -926,14 +927,6 @@ main {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
     position: relative;
     overflow: hidden;
-}
-
-.trail-intro::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(90deg, rgba(var(--active-accent-rgb), 0.04), transparent 50%);
-    pointer-events: none;
 }
 
 .trail-intro .label {
@@ -1745,6 +1738,140 @@ footer {
         width: 42px;
         height: 42px;
     }
+
+    .splash-screen::before,
+    .splash-screen::after {
+        width: 96px;
+        height: 96px;
+    }
+
+    .splash-screen::before {
+        top: 14px;
+        left: 14px;
+    }
+
+    .splash-screen::after {
+        bottom: 14px;
+        right: 14px;
+    }
+
+    .info-card::before,
+    .info-card::after,
+    .trail-intro::before,
+    .trail-intro::after,
+    .ritual-card::before,
+    .ritual-card::after {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+/* cantos ornamentais (rosas - apenas dois cantos opostos: superior esquerdo e inferior direito) */
+.splash-screen::before,
+.splash-screen::after,
+.info-card::before,
+.info-card::after,
+.trail-intro::before,
+.trail-intro::after,
+.ritual-card::before,
+.ritual-card::after,
+.search-modal::before,
+.search-modal::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    background-color: var(--corner-color, var(--accent-color, var(--gold)));
+    -webkit-mask: var(--corner-rose-mask) no-repeat center / contain;
+    mask: var(--corner-rose-mask) no-repeat center / contain;
+    transition: opacity 0.35s ease, background-color 0.4s ease;
+}
+
+.splash-screen::before,
+.splash-screen::after {
+    --corner-color: var(--gold);
+    width: clamp(120px, 18vw, 210px);
+    height: clamp(120px, 18vw, 210px);
+    opacity: 0.42;
+    z-index: 0;
+}
+
+.splash-screen::before {
+    top: 24px;
+    left: 24px;
+}
+
+.splash-screen::after {
+    bottom: 24px;
+    right: 24px;
+    transform: rotate(180deg);
+}
+
+.splash-screen > * {
+    position: relative;
+    z-index: 1;
+}
+
+.info-card::before,
+.info-card::after,
+.trail-intro::before,
+.trail-intro::after,
+.ritual-card::before,
+.ritual-card::after {
+    width: 64px;
+    height: 64px;
+    opacity: 0.4;
+    z-index: 0;
+}
+
+.info-card::before,
+.trail-intro::before,
+.ritual-card::before {
+    top: 6px;
+    left: 8px;
+}
+
+.info-card::after,
+.trail-intro::after,
+.ritual-card::after {
+    bottom: 6px;
+    right: 8px;
+    transform: rotate(180deg);
+}
+
+.info-card:hover::before,
+.info-card:hover::after,
+.trail-intro:hover::before,
+.trail-intro:hover::after,
+.ritual-card:hover::before,
+.ritual-card:hover::after {
+    opacity: 0.62;
+}
+
+.info-card > *,
+.trail-intro > *,
+.ritual-card > * {
+    position: relative;
+    z-index: 1;
+}
+
+.search-modal::before,
+.search-modal::after {
+    --corner-color: var(--gold);
+    width: 68px;
+    height: 68px;
+    opacity: 0.2;
+    z-index: 2;
+}
+
+.search-modal::before {
+    top: 5px;
+    left: 5px;
+}
+
+.search-modal::after {
+    bottom: 5px;
+    right: 5px;
+    transform: rotate(180deg);
 }
 
 /* reduz movimento se o usuário preferir */
